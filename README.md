@@ -83,12 +83,10 @@
 </tr>
 </table>
 
-<div align="center">
-  <!-- STARS_START -->⭐ Total stars: <strong>6</strong><!-- STARS_END -->
-</div>
 
-<br>
+<p align="center"><!-- STARS_START -->⭐ <strong>6</strong><!-- STARS_END --></p>
 
+ 
 <div align="center">
   <a href="https://shedov.top/"><img src="https://img.shields.io/badge/SHEDOV.TOP-black?style=flat&logoColor=white" alt="SHEDOV.TOP"></a> 
   <a href="https://crystal.you/AndrewShedov"><img src="https://img.shields.io/badge/CRYSTAL-black?style=flat&logoColor=white" alt="CRYSTAL"></a> 
