@@ -86,7 +86,7 @@
 <br>
 
 <div align="center">
-  <!-- STARS_START -->⭐ Total stars: <strong>0</strong><!-- STARS_END -->
+  <!-- STARS_START -->⭐ Total stars: <strong>6</strong><!-- STARS_END -->
 </div>
 
 <br>
