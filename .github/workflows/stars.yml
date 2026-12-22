@@ -58,7 +58,7 @@ jobs:
                   seen[repo["full_name"]] = int(repo.get("stargazers_count", 0))
 
           total_stars = sum(seen.values())
-          rendered = f"⭐ Total stars: <strong>{total_stars}</strong>"
+          rendered = f"⭐ <strong>{total_stars}</strong>"
 
           readme_path = pathlib.Path("README.md")
           content = readme_path.read_text(encoding="utf-8")
